@@ -37,6 +37,7 @@ import { options } from '@astar-network/astar-api';
 
 async function main () {
   const provider = new WsProvider('ws://localhost:9944');
+  const api = new ApiPromise(options({ provider }));
   await api.isReady;
 
   // We only display a couple, then unsubscribe
