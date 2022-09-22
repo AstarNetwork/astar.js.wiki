@@ -11,5 +11,5 @@ The following cookbook sections are available -
 - [Storage](Storage) - Snippets for working with storage
 - [Transactions](Transactions) - Snippets for working with transactions
 - [Examples](Examples) - astar.js Examples
-- [FAQ](FAQ) - astar.js Frequently asked questions
+
 
