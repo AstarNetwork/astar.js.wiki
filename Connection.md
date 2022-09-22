@@ -1,11 +1,11 @@
 
-Connect to astar node.
+To connect to astar/shiden node first install the dependencies and use ApiPromise with options.
 
 ```bash
 yarn add @polkadot/api @astar-network/astar-api
 ```
 
-- Create API instance
+Create API instance:
 
 ```ts
 import { ApiPromise } from '@polkadot/api';
