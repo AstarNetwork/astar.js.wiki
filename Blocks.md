@@ -61,7 +61,7 @@ signedBlock.block.extrinsics.forEach((ex, index) => {
 
   // explicit display of name, args & documentation
   console.log(`${section}.${method}(${args.map((a) => a.toString()).join(', ')})`);
-  console.log(meta.documentation.map((d) => d.toString()).join('\n'));
+  console.log(meta.docs.map((d) => d.toString()).join('\n'));
 
   // signer/nonce info
   if (isSigned) {
