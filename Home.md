@@ -10,7 +10,7 @@ The following cookbook sections are available -
 - [Blocks](Blocks) - Snippets around working with blocks and headers
 - [Storage](Storage) - Snippets for working with storage
 - [Transactions](Transactions) - Snippets for working with transactions
-- [Contarcts](Contarcts) - Snippets for working with contracts
+- [Contracts](Contracts) - Snippets for working with contracts
 - [Examples](Examples) - astar.js Examples
 
 
