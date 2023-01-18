@@ -1,7 +1,10 @@
 # Interact with a WASM smart contract using Astar.js
+
 ## TL;DR
 Here we'll be guiding you on how to interact with a WASM smart contract using Astar.js.
 
+## Working Example
+You can find a working example with flipper contract here https://github.com/AstarNetwork/wasm-flipper
 ---
 
 ## The WASM Smart Contract
